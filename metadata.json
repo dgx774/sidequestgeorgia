@@ -1,0 +1,6 @@
+{
+  "name": "SideQuest Georgia",
+  "description": "An anti-search-engine for spontaneity. Turn your hangout into an RPG campaign across Tbilisi and Georgia with tactile claymorphic side quests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

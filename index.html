@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>SideQuest Georgia | Spontaneous Urban RPG Adventure</title>
+    <meta name="description" content="Turn your hangout into an RPG campaign. Spontaneous quests, quirky local challenges, and tavern feasts across Tbilisi and Georgia." />
+    <meta property="og:title" content="SideQuest Georgia | Spontaneous Urban RPG Adventure" />
+    <meta property="og:description" content="Turn your hangout into an RPG campaign. Spontaneous quests, quirky local challenges, and tavern feasts across Tbilisi and Georgia." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Leaflet.js Zero-API-Key OpenStreetMap Interactive Mapping -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sq_theme_preference_v1');
+          var theme = (saved === 'dark' || saved === 'light')
+            ? saved
+            : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F6F2EA] dark:bg-[#0D111D] text-[#2C2E3E] dark:text-slate-100 antialiased selection:bg-[#F4A261] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
